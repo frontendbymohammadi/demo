@@ -1,0 +1,128 @@
+@font-face {
+    font-family: "vazir";
+    src: url(../font/vazir-Black.eot);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+a{
+    text-decoration: none;
+}
+li{
+    list-style-type: none;
+}
+body{
+    background-color: beige;
+    font-family:"vazir";
+    
+}
+.profile{
+    position: fixed;
+    top: 20%;
+    left: 45%;
+    transform: translateX(-50%);
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+        /* اینجا یه نکته داره حواست باشه ⬆*/:;
+}
+.box_img{
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    -webkit-border-radius: 100%;
+    -moz-border-radius: 100%;
+    -ms-border-radius: 100%;
+    -o-border-radius: 100%;
+    overflow: hidden;
+    /* اینجا یه نکته داره حواست باشه ⬆*/
+    box-shadow: 0px 0px 15px rgb(90, 90, 90);
+    position: absolute;
+}
+.box_img img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* اینجا یه نکته داره حواست باشه ⬆*/
+
+}
+.menu{
+    position: absolute;
+    background-color: #e78585;
+    width: 300px;
+    height: auto;
+    padding: 10px;
+    border-radius: 20px;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+    top: 230px;
+    left: -180px;
+    transition: all 1s ease-in-out;
+    -webkit-transition: all 1s ease-in-out;
+    -moz-transition: all 1s ease-in-out;
+    -ms-transition: all 1s ease-in-out;
+    -o-transition: all 1s ease-in-out;
+}
+.caption_titel_menu{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 28px;
+}
+.caption_titel_menu span{
+    color: #777;
+}
+.menu ul {
+    margin-top: 20px;
+}
+.menu ul li{
+    display: flex;
+    align-items: center;
+    justify-content: right;
+    padding: 8px 20px;
+
+}
+.menu ul li a{
+    padding-right : 10px;
+    color: black;
+    
+}
+.menu ul li img{
+    width: 20px;
+    height: 20px;
+    opacity: 0.4;
+}
+.menu::before{
+    content: "";
+    width: 40px;
+    height: 40px;
+    background-color: #e78585;
+    position: absolute;
+    right: 32px;
+    top: -20px;
+    transform: rotate(46deg);
+    -webkit-transform: rotate(46deg);
+    -moz-transform: rotate(46deg);
+    -ms-transform: rotate(46deg);
+    -o-transform: rotate(46deg);
+}
+.menu.j{
+    opacity: 0;
+    transform: translateY(180px);
+    -webkit-transform: translateY(180px);
+    -moz-transform: translateY(180px);
+    -ms-transform: translateY(180px);
+    -o-transform: translateY(180px);
+    transition: all 1s ease-in-out;
+    -webkit-transition: all 1s ease-in-out;
+    -moz-transition: all 1s ease-in-out;
+    -ms-transition: all 1s ease-in-out;
+    -o-transition: all 1s ease-in-out;
+
+    /* نگته وقتی display:none میدی دیگه ثابته و تغییر نیکنه جایگاهش اما وقتی ندی انیمیشن باعث میشه بره بالا و پایین و حالت زیبا تری پیدا کنه. */
+}

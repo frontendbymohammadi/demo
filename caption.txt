@@ -1,0 +1,2 @@
+تگ video و حالتهای meuted loop autoplay بودن
+تگ sorce
